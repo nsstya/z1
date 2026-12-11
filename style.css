@@ -1,0 +1,145 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 20px;
+    color: #000;
+    line-height: 1.5;
+}
+
+h1 {
+    font-weight: normal;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: left;
+    font-weight: normal;
+    color: #333;
+    margin-top: 0;
+}
+
+section:not(:first-of-type) h2 {
+    border-top: 1px solid #000;
+    padding-top: 15px;
+    margin-top: 32px;
+}
+
+h2, h3, ol {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+/* section:not(:first-of-type) h2 {
+    border-top: 1px solid #000;
+    padding-top: 15px;
+    text-align: left;
+    font-weight: normal;
+    color: #333;
+    margin-top: 0;
+} */
+
+h3 {
+    color: #004080;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+    margin-top: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 4px 10px 20px;
+    text-align: center;      
+    vertical-align: top;     
+}
+
+
+thead th {
+    background-color: #e8eef7;
+    text-align: center;
+    
+}
+
+.day-col {
+    background-color: #f2f2f2;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    letter-spacing: 4px;
+    text-align: center;
+    width: 40px;
+}
+
+tbody th {
+    background-color: #fafafa;
+    text-align: center;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+/* Ссылки в таблице */
+td a {
+    display: block;
+    color: #003399;
+    text-decoration: none;
+    text-align: center;
+    line-height: 1;
+    /* padding: 4px; */
+    padding: 0;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+td a:hover {
+    background-color: #ddeeff;
+    text-decoration: underline;
+}
+
+/* Списки лекций */
+section {
+    margin-bottom: 30px;
+}
+
+ol {
+    padding-left: 24px;
+}
+
+ol li {
+    margin-bottom: 6px;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #003399;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    text-align: right;
+    font-size: 0.85em;
+    color: #666;
+    margin-top: 40px;
+    border-top: 1px solid #ddd;
+    padding-top: 8px;
+}
+
+/* При переходе по якорю — отступ сверху, чтобы заголовок не «прилипал» */
+section {
+    scroll-margin-top: 20px;
+}
